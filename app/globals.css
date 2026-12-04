@@ -1,0 +1,234 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ─── Eric P. Rosberg brand palette ───────────────────────────────────────
+   brand    #470000  primary deep burgundy
+   brand-2  #500F01  secondary dark red
+   Everything else is a tint/shade of these plus warm neutrals.          */
+@theme {
+  --color-brand: #470000;
+  --color-brand-2: #500f01;
+  --color-brand-deep: #2b0000;
+  --color-brand-ink: #1f0a07;
+  --color-brand-accent: #8a2a1e;
+  --color-brand-blush: #e9cfc6;
+  --color-brand-mist: #f6e9e4;
+  --color-cream: #faf6f1;
+  --color-sand: #f2e9e1;
+
+  --font-display: var(--font-playfair), ui-serif, Georgia, serif;
+
+  --animate-hero-in: hero-in 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-word-up: word-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 12s ease-in-out infinite;
+  --animate-glow: glow 6s ease-in-out infinite;
+  --animate-fade-in: fade-in 0.5s ease-out both;
+
+  @keyframes hero-in {
+    from {
+      opacity: 0;
+      transform: translateY(28px);
+      filter: blur(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+  }
+  @keyframes word-up {
+    from {
+      opacity: 0;
+      transform: translateY(105%);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0);
+    }
+    50% {
+      transform: translate3d(0, -18px, 0);
+    }
+  }
+  @keyframes glow {
+    0%,
+    100% {
+      opacity: 0.45;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 0.7;
+      transform: scale(1.08);
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-heading: var(--font-display);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: #fffdfb;
+  --foreground: #1f0a07;
+  --card: #ffffff;
+  --card-foreground: #1f0a07;
+  --popover: #ffffff;
+  --popover-foreground: #1f0a07;
+  --primary: #470000;
+  --primary-foreground: #ffffff;
+  --secondary: #f2e9e1;
+  --secondary-foreground: #470000;
+  --muted: #f6efe9;
+  --muted-foreground: #6b5a55;
+  --accent: #f6e9e4;
+  --accent-foreground: #470000;
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: #eadfd7;
+  --input: #e4d6cd;
+  --ring: #8a2a1e;
+  --chart-1: #470000;
+  --chart-2: #500f01;
+  --chart-3: #8a2a1e;
+  --chart-4: #c98d7f;
+  --chart-5: #e9cfc6;
+  --radius: 0.625rem;
+  --sidebar: #faf6f1;
+  --sidebar-foreground: #1f0a07;
+  --sidebar-primary: #470000;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f6e9e4;
+  --sidebar-accent-foreground: #470000;
+  --sidebar-border: #eadfd7;
+  --sidebar-ring: #8a2a1e;
+}
+
+.dark {
+  --background: #1a0605;
+  --foreground: #faf6f1;
+  --card: #2b0000;
+  --card-foreground: #faf6f1;
+  --popover: #2b0000;
+  --popover-foreground: #faf6f1;
+  --primary: #e9cfc6;
+  --primary-foreground: #470000;
+  --secondary: #3a0a05;
+  --secondary-foreground: #faf6f1;
+  --muted: #3a0a05;
+  --muted-foreground: #c9b3ac;
+  --accent: #3a0a05;
+  --accent-foreground: #faf6f1;
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: rgb(255 255 255 / 10%);
+  --input: rgb(255 255 255 / 15%);
+  --ring: #c98d7f;
+  --chart-1: #e9cfc6;
+  --chart-2: #c98d7f;
+  --chart-3: #8a2a1e;
+  --chart-4: #500f01;
+  --chart-5: #470000;
+  --sidebar: #2b0000;
+  --sidebar-foreground: #faf6f1;
+  --sidebar-primary: #e9cfc6;
+  --sidebar-primary-foreground: #470000;
+  --sidebar-accent: #3a0a05;
+  --sidebar-accent-foreground: #faf6f1;
+  --sidebar-border: rgb(255 255 255 / 10%);
+  --sidebar-ring: #c98d7f;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans scroll-smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  ::selection {
+    background: #470000;
+    color: #fff;
+  }
+}
+
+/* Respect users who prefer less motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+}
