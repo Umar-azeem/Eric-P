@@ -1,4 +1,4 @@
-import { Home } from "lucide-react";
+import { Home, Store } from "lucide-react";
 import { site } from "@/app/data/site-config";
 
 const LinkedInIcon = ({ className = "" }: { className?: string }) => (
@@ -13,10 +13,13 @@ const FacebookIcon = ({ className = "" }: { className?: string }) => (
   </svg>
 );
 
+const googleBusinessUrl = "https://share.google/J92INgKYsgqyZ3FSG";
+
 export const socialProfiles = [
   { id: "linkedin", label: "LinkedIn", href: site.social.linkedin, Icon: LinkedInIcon },
   { id: "facebook", label: "Facebook", href: site.social.facebook, Icon: FacebookIcon },
   { id: "zillow", label: "Zillow", href: site.social.zillow, Icon: Home },
+  { id: "google", label: "Google", href: googleBusinessUrl, Icon: Store },
 ] as const;
 
 const tones = {
@@ -28,7 +31,7 @@ const tones = {
     "border-transparent bg-brand-mist text-brand hover:bg-brand hover:text-white",
 };
 
-/** Eric's LinkedIn, Facebook and Zillow profiles, as round icon links. */
+/** Eric's LinkedIn, Facebook, Zillow and Google Business profiles, as round icon links. */
 export default function SocialLinks({
   tone = "dark",
   size = "md",

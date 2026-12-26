@@ -34,20 +34,20 @@ export const site = {
     href: "tel:+15618551178",
   },
   email: {
-    display: "eric.rosberg@myccmortgage.com",
-    href: "mailto:eric.rosberg@myccmortgage.com",
+    display: "erosberg@nexalending.com",
+    href: "mailto:erosberg@nexalending.com",
   },
   nmls: "1691120",
   nmlsVerifyUrl:
     "http://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1691120",
 
   address: {
-    line1: "100 N. 18th Street, Ste. 1400",
-    line2: "Philadelphia, PA 19103",
+    line1: "146 Morning Dew Circle, Jupiter FL 33458",
+    line2: "Philadelphia, FL 33458",
     mapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=100+N.+18th+Street+Ste.+1400+Philadelphia+PA+19103",
+      "https://www.google.com/maps/search/146+Morning+Dew+Circle,+Jupiter+FL+33458?entry=gmail&source=g",
     embedUrl:
-      "https://www.google.com/maps?q=100+N.+18th+Street,+Philadelphia,+PA+19103&output=embed",
+      "https://www.google.com/maps/search/146+Morning+Dew+Circle,+Jupiter+FL+33458?entry=gmail&source=g",
   },
 
   social: {
@@ -63,7 +63,7 @@ export const site = {
   ],
 
   disclaimer:
-    "All loans subject to underwriting approval. Certain restrictions apply. Call for details. CrossCountry Mortgage, Inc. is an FHA Approved Lending Institution and is not acting on behalf of or at the direction of HUD/FHA or the Federal Government. Certificate of Eligibility required for VA loans. NMLS 1577942 NMLS 3029 (www.nmlsconsumeraccess.org). Equal Housing Opportunity.",
+    "All loans subject to underwriting approval. Certain restrictions apply. Call for details. CrossCountry Mortgage, Inc. is an FHA Approved Lending Institution and is not acting on behalf of or at the direction of HUD/FHA or the Federal Government. Certificate of Eligibility required for VA loans. NMLS #1691120 NMLS 3029 (www.nmlsconsumeraccess.org). Equal Housing Opportunity.",
 } as const;
 
 export type Site = typeof site;

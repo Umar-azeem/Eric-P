@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUp, Mail, MapPin, Phone, PhoneCall, Smartphone } from "lucide-react";
+import { ArrowUp, Mail, MapPin, Phone, PhoneCall, Smartphone, Store } from "lucide-react";
 import FooterText from "./FooterText";
 import BrandButton from "./shared/BrandButton";
 import BrandLogo from "./shared/BrandLogo";
@@ -18,6 +18,8 @@ const quickLinks = [
   { href: "/tools", label: "Mortgage Calculators" },
   { href: "/contact-us", label: "Contact" },
 ];
+
+const googleBusinessUrl = "https://share.google/J92INgKYsgqyZ3FSG";
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -109,6 +111,22 @@ export default function Footer() {
                       <br />
                       {site.address.line2}
                     </span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={googleBusinessUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-start gap-3 transition-colors hover:text-brand-blush"
+                >
+                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/10 transition-colors duration-300 group-hover:bg-white group-hover:text-brand">
+                    <Store className="h-4 w-4" />
+                  </span>
+                  <span>
+                    <span className="block text-[11px] uppercase tracking-wider text-white/45">Google</span>
+                    <span className="font-medium">View our Business Profile</span>
                   </span>
                 </a>
               </li>
