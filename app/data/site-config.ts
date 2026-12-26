@@ -8,7 +8,7 @@ export const site = {
   firstName: "Eric",
   initials: "ER",
   title: "Loan Originator",
-  company: "CrossCountry Mortgage",
+  company: " NEXALending Mortgage",
   keywords: [
     "Mortgage Broker",
     "VA Loans",
@@ -63,7 +63,7 @@ export const site = {
   ],
 
   disclaimer:
-    "All loans subject to underwriting approval. Certain restrictions apply. Call for details. CrossCountry Mortgage, Inc. is an FHA Approved Lending Institution and is not acting on behalf of or at the direction of HUD/FHA or the Federal Government. Certificate of Eligibility required for VA loans. NMLS #1691120 NMLS 3029 (www.nmlsconsumeraccess.org). Equal Housing Opportunity.",
+    "All loans subject to underwriting approval. Certain restrictions apply. Call for details.  NEXALending Mortgage, Inc. is an FHA Approved Lending Institution and is not acting on behalf of or at the direction of HUD/FHA or the Federal Government. Certificate of Eligibility required for VA loans. NMLS #1691120 NMLS 3029 (www.nmlsconsumeraccess.org). Equal Housing Opportunity.",
 } as const;
 
 export type Site = typeof site;
