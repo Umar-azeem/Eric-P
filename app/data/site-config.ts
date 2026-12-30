@@ -42,8 +42,8 @@ export const site = {
     "http://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/1691120",
 
   address: {
-    line1: "146 Morning Dew Circle, Jupiter FL 33458",
-    line2: "Philadelphia, FL 33458",
+    line1: "146 Morning Dew Cir, Jupiter, FL 33458",
+    line2: "   ",
     mapsUrl:
       "https://www.google.com/maps/search/146+Morning+Dew+Circle,+Jupiter+FL+33458?entry=gmail&source=g",
     embedUrl:
