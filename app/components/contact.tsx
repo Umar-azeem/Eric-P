@@ -386,9 +386,7 @@ This inquiry was sent from the ${site.name} website.`,
           </Reveal>
         </div>
 
-        <Reveal className="mt-16 overflow-hidden rounded-3xl border border-sand shadow-lg">
-          
-        </Reveal>
+        
 
         <div className="mt-16 rounded-3xl bg-cream p-6 sm:p-8">
           <Disclaimer tone="light" />
