@@ -387,13 +387,7 @@ This inquiry was sent from the ${site.name} website.`,
         </div>
 
         <Reveal className="mt-16 overflow-hidden rounded-3xl border border-sand shadow-lg">
-          <iframe
-            title={`Map of ${site.name}'s office`}
-            src={site.address.embedUrl}
-            className="h-[320px] w-full grayscale-[30%] sm:h-[400px]"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
+          
         </Reveal>
 
         <div className="mt-16 rounded-3xl bg-cream p-6 sm:p-8">
